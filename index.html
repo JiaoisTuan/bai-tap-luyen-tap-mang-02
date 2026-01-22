@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+<input type="text" id="reverse">
+<button  onclick="Change()"> Reverse</button>
+<div id="result"></div>
+<script>
+    function Change() {
+        let txt=document.getElementById("reverse").value;
+            let arr=txt.split("");
+            arr.reverse();
+            txt = arr.join("");
+       document.getElementById("result").innerHTML= txt;
+
+    }
+</script>
+
+</body>
+</html>

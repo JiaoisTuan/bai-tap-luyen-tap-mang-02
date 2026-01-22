@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input type="text" id="input">
+<button onclick="submit()">Submit</button>
+<div id="result"></div>
+<script>
+    function submit() {
+        let input = document.getElementById("input").value;
+        let result=input.split(/\s+/);
+        let count=result.length;
+
+        document.getElementById("result").innerHTML =
+            "Các từ: " + result.join(", ") + "<br>Số từ: " + count;
+
+    }
+</script>
+</body>
+</html>
